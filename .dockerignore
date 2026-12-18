@@ -1,0 +1,35 @@
+# Ambiente virtual
+venv/
+.venv/
+env/
+
+# Arquivos Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Arquivos privados
+.env
+.env.*
+!.env.example
+
+# Git
+.git/
+.gitignore
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Testes e cobertura
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Arquivos temporários
+*.log
+*.sqlite3

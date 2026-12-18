@@ -1,5 +1,23 @@
+# Ambiente virtual
 venv/
+.venv/
+env/
+
+# Arquivos Python
 __pycache__/
-*.pyc
-db.sqlite3
-media/
+*.py[cod]
+
+# Variáveis de ambiente
+.env
+.env.*
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Banco de dados local
+*.sqlite3
